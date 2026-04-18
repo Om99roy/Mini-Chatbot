@@ -31,7 +31,10 @@ This project demonstrates the use of LangChain with Streamlit for building a sim
    ```
 
 4. Set up your API key:
-   - Edit `my_secret.py` and add your Groq API key
+   - Create a `my_secret.py` file (not committed to Git) with:
+     ```python
+     groq_api_key = 'your_groq_api_key_here'
+     ```
    - Or set environment variable: `export GROQ_API_KEY='your_key_here'`
 
 ## Usage
