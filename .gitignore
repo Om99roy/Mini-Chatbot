@@ -1,0 +1,6 @@
+myenv/
+my_secret.py
+__pycache__/
+*.pyc
+.env
+.DS_Store
